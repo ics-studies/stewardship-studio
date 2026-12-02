@@ -24,7 +24,7 @@ four rulings that return.
 |---|---|---|
 | Rollback: The Tribunal of Stars | Seven-chapter narrative decision simulation | Private candidate; no complete public build |
 | First Contact: Unknown Mind | Cinematic contact narrative | Public showcase; demo boundary in review |
-| Before the Rollback | Possibility Archive, case one | English 15–20 minute vertical slice prepared for controlled release |
+| Before the Rollback | Possibility Archive, case one | Free English 15–20 minute vertical slice |
 
 ## Public/private boundary
 

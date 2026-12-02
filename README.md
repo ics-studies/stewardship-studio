@@ -34,6 +34,6 @@ playtests, protected lore and production credentials remain private.
 
 ## Links
 
-- [ICS Games](https://ics-studies.org/en/games)
+- [ICS academic website](https://ics-studies.org/en/)
 - [ICS Publications](https://github.com/ics-studies/ics-publications)
 - [ICS Portfolio](https://github.com/ics-studies/ics-portfolio)

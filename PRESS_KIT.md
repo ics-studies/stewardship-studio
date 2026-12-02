@@ -1,0 +1,1 @@
+Public game screenshots and factual descriptions may be used for editorial coverage with attribution to Stewardship Studio / Xue Zhi Xin (ICS-TEC). Do not use them to imply endorsement or to redistribute protected game content.

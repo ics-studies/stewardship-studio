@@ -18,12 +18,12 @@ four rulings that return.
 
 ![The Adjudicator](../the-adjudicator/assets/cover.png)
 
-## In development
+## Demos and development
 
 | Game | Current public identity | State |
 |---|---|---|
-| Rollback: The Tribunal of Stars | Seven-chapter narrative decision simulation | Private candidate; no complete public build |
-| First Contact: Unknown Mind | Cinematic contact narrative | Public showcase; demo boundary in review |
+| Rollback: The Tribunal of Stars | Seven-chapter narrative decision simulation | Free complete-prologue demo; later chapters private |
+| First Contact: Unknown Mind | Cinematic contact narrative | Free Aster vertical slice; other minds private |
 | Before the Rollback | Possibility Archive, case one | Free English 15–20 minute vertical slice |
 
 ## Public/private boundary
